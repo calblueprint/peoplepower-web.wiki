@@ -5,6 +5,17 @@
 - `master`: complete version of the web-app
 - `pp-web-base`: basic version of the web-app (does not use Airlock)
 
+## Engineering Documentation
+- [Project Structure](https://github.com/calblueprint/peoplepower-web/wiki/Project-Structure)
+- Dependencies Documentation (see 2 sections below)
+- Bill Generation
+- [Technical Architecture](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture) of peoplepower-web and peoplepower-node
+- [Routing](https://github.com/calblueprint/peoplepower-web/wiki/Routing)
+
+## Design Documentation
+- [Figma Guide](https://www.notion.so/Figma-Documentation-f062543f297746ea94a6c11f7cc08763)
+- [Files (Figma)](https://www.figma.com/file/jPJ59YeB2EXNMpjPHKtm5B/People-Power-Solar-Cooperative)
+
 ## Dependencies
 1. The 'Air Suite'
    - Airtable
@@ -13,10 +24,6 @@
 2. Paypal
 3. HighCharts
 4. Redux
-
-## Design
-- [Design Documentation](https://www.notion.so/Figma-Documentation-f062543f297746ea94a6c11f7cc08763)
-- [Files (Figma)](https://www.figma.com/file/jPJ59YeB2EXNMpjPHKtm5B/People-Power-Solar-Cooperative)
 
 ## Useful skills for someone to continue development
 Required:
