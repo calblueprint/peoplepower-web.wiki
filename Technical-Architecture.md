@@ -30,9 +30,9 @@ The screens that are shown sits on top of this architecture, and the frontend lo
 
 Again, in an ideal world, this abstraction barrier would be 100% adhered to, but we do violate this rule sometimes. By and large (again), this is the architectural design we have tried to follow.
 
-For a more detailed description of what the rest of the project looks like, see [project structure](https://github.com/calblueprint/peoplepower-web/wiki/Project-Structure).
+- For a more detailed description of what the rest of the project looks like, see [project structure](https://github.com/calblueprint/peoplepower-web/wiki/Project-Structure).
 
-For more details about the technical architecture of specific components, see [our feature-specific documentation](https://github.com/calblueprint/peoplepower-web/wiki/Features)
+- For more details about the technical architecture of specific components, see [our feature-specific documentation](https://github.com/calblueprint/peoplepower-web/wiki/Features)
 
 ## peoplepower-node
 
