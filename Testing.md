@@ -1,10 +1,13 @@
 ## Unit Testing
 ... it does not exist 🥺
+
+The way we envisioned testing, however, was to have it mirror the format of our technical architecture
+
 TODO: add ideas that we've had about testing
 
 
 ## Testing Pipeline
-We've had a testing pipeline for most our development in Spring 2020, but we've removed it with https://github.com/calblueprint/peoplepower-web/pull/164 because the unit tests depended on some fictitious records in Airtable.
+We've had a testing pipeline for most our development in Spring 2020, but we've removed it with [#164](https://github.com/calblueprint/peoplepower-web/pull/164) because the unit tests depended on some fictitious records in Airtable.
 
 The way to set it up, however, would be to create a workflows folder in the .github folder at root. Within the workflows folder, create a file called `core.yml` that looks like:
 
