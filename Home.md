@@ -24,7 +24,7 @@ _These are external links to Notion pages_
    - Airtable
    - Airlock
    - Airtable Schema Generator
-2. Paypal
+2. [Paypal](https://github.com/calblueprint/peoplepower-web/wiki/Paypal)
 3. HighCharts
 4. Redux
 
