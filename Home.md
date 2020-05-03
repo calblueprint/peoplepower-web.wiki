@@ -16,6 +16,7 @@
 ## Design Documentation
 - [Figma Guide](https://www.notion.so/Figma-Documentation-f062543f297746ea94a6c11f7cc08763)
 - [Files (Figma)](https://www.figma.com/file/jPJ59YeB2EXNMpjPHKtm5B/People-Power-Solar-Cooperative)
+- [User Testing Feedback (we couldn't get to)](https://www.notion.so/Unaddressed-User-Testing-Feedback-bce13f1bbe7e45489f1d67a711ad2d27)
 
 ## Dependencies
 1. The 'Air Suite'
