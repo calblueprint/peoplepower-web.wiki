@@ -1,4 +1,5 @@
-For a summary of completed/incompleted features as of May 4, 2020, see [Product Roadmap (Summary)](https://github.com/calblueprint/peoplepower-web/wiki/Product-Roadmap-(Summary)).
+- For a summary of completed/incompleted features as of May 4, 2020, see [Product Roadmap (Summary)](https://github.com/calblueprint/peoplepower-web/wiki/Product-Roadmap-(Summary)).
+- For a list of great starting points for development, see [Starting Points](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(development))
 
 ## Branches
 - `master`: complete version of the web-app
@@ -15,7 +16,7 @@ For a summary of completed/incompleted features as of May 4, 2020, see [Product 
 
 ## Design
 - [Design Documentation](https://www.notion.so/Figma-Documentation-f062543f297746ea94a6c11f7cc08763)
-- (Figma) Files
+- [Files (Figma)](https://www.figma.com/file/jPJ59YeB2EXNMpjPHKtm5B/People-Power-Solar-Cooperative)
 
 ## Useful skills for someone to continue development
 Required:
