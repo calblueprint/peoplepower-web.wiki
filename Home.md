@@ -9,7 +9,7 @@
 - [Troubleshooting](https://github.com/calblueprint/peoplepower-web/wiki/Troubleshooting)
 - [Project Structure](https://github.com/calblueprint/peoplepower-web/wiki/Project-Structure)
 - Dependencies Documentation (see 2 sections below)
-- Bill Generation
+- [Bill Generation](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
 - [Technical Architecture](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture) of peoplepower-web and peoplepower-node
 - [Routing](https://github.com/calblueprint/peoplepower-web/wiki/Routing)
 
