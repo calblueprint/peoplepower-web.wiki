@@ -28,6 +28,10 @@ _These are external links to Notion pages_
 3. HighCharts
 4. Redux
 
+## Notes
+- Project News is referred to as Community in the codebase. So the Project News screen is the `Community.js` component, the css for that is `community.css` etc.
+
+
 ## Useful skills for someone to continue development
 Required:
 - Familiar with JavaScript
