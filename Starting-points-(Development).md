@@ -19,10 +19,26 @@ Currently, we have a map view component partially implemented but not used in th
 
 **What's missing**
 
-There are __ parts that need to be implemented: 
+There are 4 main parts that need to be implemented: 
 
-* **Order List View**
+* **User Location** 
+    * Need to find the latitude and longitude of the current user 
 
+* **Project Group Location**
+    * Need to find the latitude and longitude for each of the project group
+    * Convert project group list to markers where each marker object looks like 
+        * marker = {
+            name: [project group name], 
+            position: {lat: [project group latitude], lng: [project group longitude]}
+          }
+
+* **List View**
+    * Need to order project groups in order of closeness from the users location
+    * Display the distance from the user for each project group in the project group card
+
+* **Map View
+    * rewrite initialCenter of <Map/> to the user's longitude and latitude
+    * make sure markers are being correctly passed in
 
 ### 6. Reorganize bill generation to run user ids and not meter ids
 
