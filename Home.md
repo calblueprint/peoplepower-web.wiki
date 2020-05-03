@@ -1,4 +1,4 @@
-Welcome to the peoplepower-web wiki!
+For a summary of completed/incompleted features as of May 4, 2020, see [Product Roadmap (Summary)](https://github.com/calblueprint/peoplepower-web/wiki/Product-Roadmap-(Summary)).
 
 ## Branches
 - `master`: complete version of the web-app
