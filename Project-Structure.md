@@ -18,34 +18,34 @@ Within `src`, the files are organized as follows:
 
 ```
 - __tests__
-  - (All test files. The structure of this folder mirrors the structure of the project folder. Currently empty)
+    - (All test files. The structure of this folder mirrors the structure of the project folder. Currently empty)
 - assets
 - components
-  - (Here are all app-level reusable components, like navbar, loading component, dropdown etc.)
+    - (Here are all app-level reusable components, like navbar, loading component, dropdown etc.)
 - lib
-  - airlock /* all functionality related to airlock */
-  - airtable /* all functionality related to airtable */
-  - highcharts /* all functionality related to highcharts */
-  - paypal /* all functionality related to paypal */
-  - redux /* all functionality related to redux + different helper functions */
-  - ... (the rest are all different utility files with the business logic for various screens)
+    - airlock /* all functionality related to airlock */
+    - airtable /* all functionality related to airtable */
+    - highcharts /* all functionality related to highcharts */
+    - paypal /* all functionality related to paypal */
+    - redux /* all functionality related to redux + different helper functions */
+    - ... (the rest are all different utility files with the business logic for various screens)
 - screens
-  - admin
-    - components
-      - (Here are all components specific to the admin dashboard screens. This way it's easy to tell which files are "helper components" and which ones are the actual "screen components". The folders below follow the same format)
+    - admin
+        - components
+        - (Here are all components specific to the admin dashboard screens. This way it's easy to tell which files are "helper components" and which ones are the actual "screen components". The folders below follow the same format)
     - ... (files related to the .. folder: in this case, admin)
-  - auth
-  - general
-  - onboarding
-    - components
-    - steps
-      - (the onboarding folder is a little different in it having a steps folder, which contains 'sub-components' for each step of onboarding that a user goes through)
-    - components
-    - ... (files related to the .. folder: in this case, onboarding)
-  - shared
-  - subscriber
-- styles
-  - (Here are all the CSS/styling files)
+    - auth
+    - general
+    - onboarding
+        - components
+        - steps
+          - (the onboarding folder is a little different in it having a steps folder, which contains 'sub-components' for each step of onboarding that a user goes through)
+        - components
+        - ... (files related to the .. folder: in this case, onboarding)
+      - shared
+      - subscriber
+    - styles
+      - (Here are all the CSS/styling files)
 - App.js
 - colors.js /* all color constants used in the app */
 - constants.js  /* all constants used in the app */
