@@ -15,16 +15,16 @@ When choosing a project group, we want the functionality of ordering project gro
 
 **What we have**
 
-Currently, we have a map view component partially implemented but not used in the project. In ProjectGroupStep.js, you would need to implement handleViewChange() and that should allow for the map view to be a viable option. Then, in ProjectGroupMapView.js, you will see a partially implemented map view. The initial center of the map is hardcoded and the markers are implemented assuming markers are correctly passed in as props.
+Currently, we have a map view component partially implemented but not used in the project. In `ProjectGroupStep.js`, you would need to implement `handleViewChange()` and that should allow for the map view to be a viable option. Then, in `ProjectGroupMapView.js`, you will see a partially implemented map view. The initial center of the map is hardcoded and the markers are implemented assuming markers are correctly passed in as props.
 
 **What's missing**
 
 There are 4 main parts that need to be implemented: 
 
-* **User Location** 
+1. **User Location** 
     * Need to find the latitude and longitude of the current user 
 
-* **Project Group Location**
+2. **Project Group Location**
     * Need to find the latitude and longitude for each of the project group
     * Convert project group list to markers where each marker object looks like 
         * marker = {
@@ -32,11 +32,11 @@ There are 4 main parts that need to be implemented:
             position: {lat: [project group latitude], lng: [project group longitude]}
           }
 
-* **List View**
+3. **List View**
     * Need to order project groups in order of closeness from the users location
     * Display the distance from the user for each project group in the project group card
 
-* **Map View
+4. **Map View**
     * rewrite initialCenter of <Map/> to the user's longitude and latitude
     * make sure markers are being correctly passed in
 
