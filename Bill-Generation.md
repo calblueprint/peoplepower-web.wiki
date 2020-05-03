@@ -16,6 +16,7 @@ After that the following happens in order for each subscriber within the solar p
 Every Subscriber user has a Utility API Meter ID associated with their account. The server uses this and pulls the latest PG&E bill from the Utility API. 
 
 Endpoint Docs: https://utilityapi.com/docs/api/bills/list
+
 URL Format: `https://utilityapi.com/api/v2/bills?meters=${meterId}&limit=1&order=latest_first`;
 
 It then uses this bill to calculate the following values:
