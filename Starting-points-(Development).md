@@ -8,11 +8,25 @@ See Issues tab to the left
 See [Testing](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
 
 ### 5. Implementing map view
-TODO: Ashley
+
+**Problem** 
+
+When choosing a project group, we want the functionality of ordering project group based on closeness and being able to view the project groups on a map based on the user's current location.
+
+**What we have**
+
+Currently, we have a map view component partially implemented but not used in the project. In ProjectGroupStep.js, you would need to implement handleViewChange() and that should allow for the map view to be a viable option. Then, in ProjectGroupMapView.js, you will see a partially implemented map view. The initial center of the map is hardcoded and the markers are implemented assuming markers are correctly passed in as props.
+
+**What's missing**
+
+There are __ parts that need to be implemented: 
+
+* **Order List View**
+
 
 ### 6. Reorganize bill generation to run user ids and not meter ids
 
-**Problem**
+**Problem** 
 
 In early 2020, Lora Jo Foo took on both meters in her building when the other tenant moved out. This meant that she effectively had two PG&E bills. Currently our Bill Generation flow only supports one meter per subscriber.
 
