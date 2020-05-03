@@ -51,7 +51,9 @@ Once the server knows day-to-day production values for the subscriber, it saves 
 Finally, the server downloads the subscriber's rate schedule and computes three key values for the bill: 
 
 **Estimated Rebate:** `-1 * Net PGE Usage * Rebate Rate`
+
 **Current Charges:** `Total System Production * People Power Rate`
+
 **Amount Due:** `Current Charges + Previous Bill Balance - Estimated Rebate`
 
 All values are rounded to 2 decimal points. 
@@ -77,11 +79,13 @@ The PDF Generation process only receives a subscriber ID. From this subscriber I
 After downloading the data, the server generates charts. It does this using a library called [HighCharts](https://www.highcharts.com/docs/index), specifically their [HighCharts Export Server](https://github.com/highcharts/node-export-server) package. There are two charts on the Bill PDF: one on the front for the production data for that month and one on the back showing the subscriber's costs over time. The charts are generated and saved as images in the `temp/` folder under the names: `${bill.id}_chart1.png` and `${bill.id}_chart2.png`
 
 **Production Chart**
+
 The Production Chart uses three variables from the latest bill on Airtable: `Start Date`, `End Date`, and `Chart Generation Data`. It expects the Chart Generation Data to be a list of comma-separated values representing the kilowatt hours generated on the days between the start and end date. 
 
 The chart is made by enumerating the dates between start date and end date, turning them into strings, and using them as labels for the X-Axis of the chart. The Y-Values are the values from `Chart Generation Data`
 
 **Effective Cost Chart**
+
 This chart shows how much the Subscriber has paid for their energy vs how much they would have paid if using PG&E. It uses data from all previous subscriber bills.
 
 True costs are calculated using the formula: `EBCE Charges + PG&E Charges + Current Charges - EBCE Rebate - Estimated Rebate`
