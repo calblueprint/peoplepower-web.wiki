@@ -1,0 +1,3 @@
+![Diagram](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/120fe36d-a0ac-4941-be2e-f66fc5457fa3/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200503%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200503T003605Z&X-Amz-Expires=86400&X-Amz-Signature=e10101d8b598704c81cb27901fafc77b728207374a122087b1061d794908f0d7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+
+TODO: 
