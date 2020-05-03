@@ -10,7 +10,7 @@
 2. Beneficiary Form
 3. SSN Storage
 
-## Missing functions in implemented features
+## Unimplemented functions in implemented features
 1. Bill Generation 
     - use user ids instead of meter ids
 2. Project News 
@@ -19,6 +19,7 @@
     - as a non General Owner
     - map view for project group selection
     - search for a project group (currently a textbox with no functionality)
+    - forgot password (not implemented)
 4. General Owner Dashboard 
     - show information about Solar Project
     - list portfolio of projects in Owner's Project Group 
