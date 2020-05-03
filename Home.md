@@ -6,6 +6,7 @@
 - `pp-web-base`: basic version of the web-app (does not use Airlock)
 
 ## Engineering Documentation
+- [Troubleshooting](https://github.com/calblueprint/peoplepower-web/wiki/Troubleshooting)
 - [Project Structure](https://github.com/calblueprint/peoplepower-web/wiki/Project-Structure)
 - Dependencies Documentation (see 2 sections below)
 - Bill Generation
