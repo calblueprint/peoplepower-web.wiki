@@ -5,6 +5,7 @@ Bill generation is a process that lives in the backend of our web app that gener
 ## Bill Creation
 
 Endpoint: `https://peoplepower-node.herokuapp.com/generate`
+
 Body Parameters: `[solarProjectId]`
 
 The bill creation step is initiated by a super admin from the super admin dashboard. The super admin will see a button for each solar project that exists, clicking the button will send a request with the ID of the solar project to the backend, which will start generating bills for all subscribers under that solar project. 
@@ -35,7 +36,9 @@ It then uses this bill to calculate the following values:
 Next, the server queries the Enphase API for the production data produced by the solar system over the time frame of the subscriber's bill. 
 
 Endpoint Docs: `https://developer.enphase.com/docs#api-systems`
+
 URL Format: `https://api.enphaseenergy.com/api/v2/systems/${systemId}/energy_lifetime?${queryParameters}`
+
 Query Parameters for the URL include: Enphase API Key, Enphase User ID, Production Type (all), Start Date, and End Date
 
 The information it gets back is for the _entire_ project group. It then uses a special resolver function to convert the object it receives from the API to an array of KwH data points for _just_ the current subscriber. These resolver functions are hardcoded into the server and need to be updated whenever there is a new subscriber.
@@ -63,6 +66,7 @@ Then it creates the bill on airtable and kicks off the PDF Generation process
 ## PDF Generation
 
 Endpoint: `https://peoplepower-node.herokuapp.com/regenerate`
+
 Query Parameters: `[subscriberId]`
 
 PDF Generation happens completely separate from Bill Generation. This is so that it is easy for the admin to regenerate a bill PDF after making changes to the bill in Airtable. It can be initiated by visiting the URL above and passing in a subscriber ID, but it also happens immediately after the bill creation process. 
@@ -119,6 +123,7 @@ To approve the bill, the admin simply clicks the link in the email which sends a
 If the admin notices a discrepancy in the data, they can manually change the values on airtable and click the Regenerate link. This will send a request to the server to regenerate a new PDF for the latest bill. Regeneration will send a new email with a new PDF. 
 
 **Approval URL Format:** `https://peoplepower-node.herokuapp.com/approve?id=${latestBill.id}`
+
 **Regeneration URL Format:** `https://peoplepower-node.herokuapp.com/regenerate?subscriberId=${subscriber.id}`
 
 ## Errors
