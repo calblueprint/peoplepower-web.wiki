@@ -52,4 +52,8 @@ Within `src`, the files are organized as follows:
 - index.js
 ```
 
-The key thing to note here is that **all external dependencies can be found within `src/lib`, with 1 folder per dependency**. So all functionality related to Paypal, for instance, can be found int `src/lib/paypal/paypal.js`. Each folder, therefore, can be thought of as a stand-alone module that can be easily swapped out with another if necessary (e.g. if we want to use another payment provider, we can replace the `paypal` folder and change the import/calling of functions from there in otherparts of the project
+The key thing to note here is that **all external dependencies can be found within `src/lib`, with 1 folder per dependency**. So all functionality related to Paypal, for instance, can be found int `src/lib/paypal/paypal.js`. Each folder, therefore, can be thought of as a stand-alone module that can be easily swapped out with another if necessary (e.g. if we want to use another payment provider, we can replace the `paypal` folder and change the import/calling of functions from there in otherparts of the project.
+
+For a more detailed description of what the technical architecture of the web client looks like, see the peoplepower-web section of [Technical Architecture](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture).
+
+For more details about the technical architecture of specific components, see [our feature-specific documentation](https://github.com/calblueprint/peoplepower-web/wiki/Features)
