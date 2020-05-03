@@ -4,10 +4,10 @@
 At a high level, the project consists of a web-client (peoplepower-web) that talks to a node server (peoplepower-node). The node server interfaces with Airtable via Airlock for most client-side activities, and interfaces directly with Airtable for bill generation. This page will talk more about the technical architecture each component.
 
 ## peoplepower-web
-TODO
+TODO: @dfangshuo
 
 ## peoplepower-node
 
-TODO
+TODO: @aivantg
 
-For more information about the bill generation part of the server, see [Bill Generation](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
+For more information about the bill generation part of the node server, see [Bill Generation](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
