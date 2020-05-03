@@ -14,7 +14,7 @@ Welcome to the peoplepower-web wiki!
 4. Redux
 
 ## Design
-- Documentation
+- [Design Documentation](https://www.notion.so/Figma-Documentation-f062543f297746ea94a6c11f7cc08763)
 - (Figma) Files
 
 ## Useful skills for someone to continue development
