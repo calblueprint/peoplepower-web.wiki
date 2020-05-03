@@ -16,3 +16,12 @@ Welcome to the peoplepower-web wiki!
 ## Design
 - Documentation
 - (Figma) Files
+
+## Useful skills for someone to continue development
+Required:
+- Familiar with JavaScript
+- Familiar with React
+
+Bonus:
+- Familiar with Redux (not necessary, as we are using a lot of the Redux APIs)
+- Familiar with Airtable (not required, as our documentation aims to cover most of our use cases)
