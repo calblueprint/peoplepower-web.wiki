@@ -51,3 +51,5 @@
 10. Charts UI
 11. Settings Page
     - functionality
+
+For a more detailed breakdown, see [our Product Roadmap on Notion](https://www.notion.so/PP-Power-Product-Roadmap-243a992abd474e71a00555f785f9dc5c)
