@@ -1,4 +1,4 @@
-## 9 points to jump in
+## 10 points to jump in
 ### 1. Finding a way to use ACH or some other fee-free payment platform in place of Paypal
 ### 2. Finding a way to store and securely communicate SSNs
 ### 3. General Bug Fix, go through tickets
@@ -80,3 +80,5 @@ TOOD: @aivantg
 
 ### 9. Logging
 No logging is currently used. Solutions like Sentry or Fullstory can be considered to log errors
+
+### 10. CSS  Clean-up
