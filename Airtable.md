@@ -19,3 +19,9 @@ Our project uses an Airtable Schema Generator to automatically generate:
 - code corresponding to CRUD calls to those tables
 
 These are the functions we use for the rest of our project. See [Airtable Schema Generator](https://github.com/calblueprint/peoplepower-web/wiki/Airtable-Schema-Generator) for more information about this.
+
+
+## Views
+An underutilized feature that we initially discussed was using Airtable Views, which are different (literally) views into the database. [This could allow for the display of only a subset of the rows or columns, and API calls made to a particular view would only return data in that view](https://support.airtable.com/hc/en-us/articles/202624989-Guide-to-views).
+
+This is something that could be potentially very useful for future use cases (e.g. querying for subscribers could just be a query on the Owners table with the 'Subscriber' View), and is something worth looking into.
