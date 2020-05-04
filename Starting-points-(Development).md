@@ -1,4 +1,4 @@
-## 8 points to jump in
+## 9 points to jump in
 ### 1. Finding a way to use ACH or some other fee-free payment platform in place of Paypal
 ### 2. Finding a way to store and securely communicate SSNs
 ### 3. General Bug Fix, go through tickets
@@ -77,3 +77,6 @@ Regardless, supporting this would require some significant changes, so if it tru
 
 ### 8. Divesting
 TOOD: @aivantg
+
+### 9. Logging
+No logging is currently used. Solutions like Sentry or Fullstory can be considered to log errors
