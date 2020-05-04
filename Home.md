@@ -4,6 +4,9 @@ _Last updated: May 4, 2020_
 
 - For a summary of completed/incompleted features as of May 4, 2020, see [Product Roadmap (Summary)](https://github.com/calblueprint/peoplepower-web/wiki/Product-Roadmap-(Summary)).
 - For a list of great starting points for development, see [Starting Points](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(development))
+## Quickstart
+- For peoplepower-web, see the README [here](https://github.com/calblueprint/peoplepower-web)
+- For peoplepower-node, see the README [here](https://github.com/calblueprint/peoplepower-node)
 
 ## Pending Documentation
 - [Charts](https://github.com/calblueprint/peoplepower-web/wiki/Charts)
