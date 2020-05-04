@@ -22,6 +22,7 @@
 @dfangshuo
 
 **Roles**: **Project Leader (Spring 2020)**, Developer (Fall 2019)
+**Owns**: Paypal, Billing, Airlock
 
 ### Iris Hou
 @iris-hou
@@ -43,3 +44,4 @@
 @ethanlee16
 
 **Roles**: Mentor (Integration Team) (Fall 2019 - Spring 2020)
+**Owns**: Airlock
