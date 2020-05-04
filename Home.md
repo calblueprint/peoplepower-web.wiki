@@ -9,6 +9,7 @@
 - [Redux](https://github.com/calblueprint/peoplepower-web/wiki/Redux)
 - [Routing](https://github.com/calblueprint/peoplepower-web/wiki/Routing)
 - [Testing - peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
+- [Starting points for development - Divesting](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(Development))
 
 ## Branches
 - `master`: complete version of the web-app
@@ -16,13 +17,14 @@
 
 ## Engineering Documentation
 - [Troubleshooting](https://github.com/calblueprint/peoplepower-web/wiki/Troubleshooting)
-- [Documentationn on Features](https://github.com/calblueprint/peoplepower-web/wiki/Features)    // Feature-specific Documentation broken down by Feature
+- [Documentation on Features](https://github.com/calblueprint/peoplepower-web/wiki/Features)    // Feature-specific Documentation broken down by Feature
 - [Project Structure](https://github.com/calblueprint/peoplepower-web/wiki/Project-Structure)
 - Dependencies Documentation (see 2 sections below)
 - [Bill Generation](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
 - [Technical Architecture](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture) of peoplepower-web and peoplepower-node
 - [Routing](https://github.com/calblueprint/peoplepower-web/wiki/Routing)
 - [Charts](https://github.com/calblueprint/peoplepower-web/wiki/Charts)
+- [Testing](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
 
 ## Design Documentation
 _These are external links to Notion pages_
@@ -32,12 +34,12 @@ _These are external links to Notion pages_
 
 ## Dependencies
 1. The 'Air Suite'
-   - Airtable
-   - Airlock
-   - Airtable Schema Generator
+   - [Airtable](https://github.com/calblueprint/peoplepower-web/wiki/Airtable)
+   - [Airlock](https://github.com/calblueprint/peoplepower-web/wiki/Airlock)
+   - [Airtable Schema Generator](https://github.com/calblueprint/peoplepower-web/wiki/Airtable-Schema-Generator)
 2. [Paypal](https://github.com/calblueprint/peoplepower-web/wiki/Paypal)
 3. [HighCharts](https://github.com/calblueprint/peoplepower-web/wiki/Charts)
-4. Redux
+4. [Redux](https://github.com/calblueprint/peoplepower-web/wiki/Redux)
 
 ## Notes
 - Project News is referred to as Community in the codebase. So the Project News screen is the `Community.js` component, the css for that is `community.css` etc.
