@@ -1,7 +1,7 @@
 ## General
 Most of the documentation on Airtable exists in the Airtable base itself. If you go to the Airtable base, you should be able to hover over the base name to see documentation on the base.
 
-If you hover over the table/column name, you should also be able to see documentation for the table/column, where relevant. 
+Most of the table and column names have self-explaining names, but for potentially confusing cases we have included documentation. If you hover over the table/column name, you should also be able to see documentation for the table/column, where relevant. 
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/95e97cf8-8eb7-4fa4-9cb1-3c6ae01525e9/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200504%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200504T041833Z&X-Amz-Expires=86400&X-Amz-Signature=5975bf482842f40ca298c007b32a860545b22a8666c122b9ea50a193920a21b9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
@@ -9,6 +9,7 @@ To minimize duplication, the documentation there will not be duplicated here.
 
 ## Making Changes
 - In general, **no table should be deleted**. Deleting any table will cause the app to break, as the table depends on all tables in some capacity or another.
+- Changing the type of the column can also cause the code to break, and one should look through how a particular column is used in the codebase before making such a change.
 - In general, **no column name should be changed and no column should be deleted**, as all columns are used by the app at some point to access information, and changing column names, case etc. would break things.
 
 ## Airtable Schema Generator
