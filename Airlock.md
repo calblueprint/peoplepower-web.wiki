@@ -2,6 +2,11 @@
 
 In people-power, Airlock is used as our main mode of interaction with Airtable. It is used for authentication and access control. 
 
+## IMPORTANT: CORS
+The peoplepower web-client and server MUST be hosted using the same URL suffix, or Airlock would not work because of CORS issue. This is fixed on Chrome (so hosting it on URLs with different suffixes would work on Chrome, but it would not work on Safari or a couple of other browsers).
+
+To be more explicit, the web-client and server should be of the form {some prefix}.peoplepower.com and {some other prefix}.peoplepower.com respectively.
+
 ## Use cases elaborated
 For authentication, we make use of Airlock's `base.register`, `base.login` and `base.logout` calls to handle login, sign up, and log out. Under the hood, Airlock handles authentication, hashing of passwords, and issuing of access tokens to browsers automatically for us, which is why code for these 3 things do not exist explicitly in the codebase.
 
