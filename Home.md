@@ -4,6 +4,7 @@ _Last updated: May 4, 2020_
 
 - For a summary of completed/incompleted features as of May 4, 2020, see [Product Roadmap (Summary)](https://github.com/calblueprint/peoplepower-web/wiki/Product-Roadmap-(Summary)).
 - For a list of great starting points for development, see [Starting Points](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(development))
+- [Acknowledgements/Knowledge Owners](https://github.com/calblueprint/peoplepower-web/wiki/Acknowledgements)
 ## Quickstart
 - For peoplepower-web, see the README [here](https://github.com/calblueprint/peoplepower-web)
 - For peoplepower-node, see the README [here](https://github.com/calblueprint/peoplepower-node)
@@ -65,5 +66,3 @@ Required:
 Bonus:
 - Familiar with Redux (not necessary, as we are using a lot of the Redux APIs)
 - Familiar with Airtable (not required, as our documentation aims to cover most of our use cases)
-
-- [Acknowledgements/Knowledge Owners](https://github.com/calblueprint/peoplepower-web/wiki/Acknowledgements)
