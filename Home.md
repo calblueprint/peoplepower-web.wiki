@@ -17,7 +17,7 @@ _Last updated: May 4, 2020_
 
 ## Branches
 - `master`: complete version of the web-app
-- `pp-web-base`: basic version of the web-app (does not use Airlock)
+- `pp-web-base`: basic version of the web-app (does not use Airlock) - currently not functional as is
 
 ## Engineering Documentation
 - [Troubleshooting](https://github.com/calblueprint/peoplepower-web/wiki/Troubleshooting)
