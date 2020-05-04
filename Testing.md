@@ -1,12 +1,42 @@
 ## Unit Testing
 ... it does not exist 🥺
 
-The way we envisioned testing, however, was to have it mirror the format of our technical architecture
+The way we envisioned testing, however, was to have it mirror the format of our technical architecture, which is a 'narrow waist' waist architecture that is elaborated more on [here](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture). Essentially, our app enforces different layers of abstractions, each using a set of common functions at lower levels of abstractions, and so we can build our testing suite in that same structure as well (this is what we initially attempted, elaborated below in the Old Testing Suite section).
 
-TODO: add ideas that we've had about testing
+## peoplepower-web
 
+### Old Testing Suite
+Our old testing suite lived in a `__tests__` folder in `src/`, with the folder structure there mirroring the structure of our `src/` folder. We had unit tests that  mirrored our technical architecture:
 
-## Testing Pipeline
+```
+-- peoplepower-web
+  -- src
+      -- __tests__
+          -- lib
+              - airtable.spec.js   
+              - request.spec.js
+```
+
+`airtable.spec.js` had unit tests for the lowest level of function calls that we made directly to Airtable (or Airlock), while  `request.spec.js`had  unit tests for the `request.js` functions.
+
+All this was set up in a testing pipeline (see Testing Pipeline section below) that ran every time we pushed, so we had an immediate, first-cut alarm for pushes that broke anything.
+
+These tests were basically testing calls to Airtable APIs, which read, updated and wrote some data to Airtable to ensure that this functionality exist. In order to support these tests,  a dummy table called Test  (Development) was made in our Airtable base, and dummy records (beginning with Test ...)  was also present in various tables.
+
+### Ideas about Testing
+
+_The following section is more discussion-based and is meant to be a collection of thoughts and trade-offs we considered when it came to testing, for future developers to consider when they consider implementing their own testing suite._
+
+What we also had planned but never got around to was having unit tests for our utility functions as well, and finally having integration tests for our react components using Jenkins. This is what we meant by having a testing suite that mirrored our technical architecture. We still think this is the optimal approach; so in the ideal case, there would be a unit test for every function in lib, and a test for every react component, as well as integration tests on top of that. In practice, however, that might be difficult to maintain.
+
+The current approach of testing relies on specific dummy data being in Airtalbe, which probably wouldn't be the most ideal solution in a production environment. Some alternatives we considered were:
+
+-  have the tests make a request to a different Airtable base. The point of this reset, then, would just be to check that the API is still functional.
+    - The cons of such an approach would be the need to have an entire base supported just for testing. This was initially simple with naked Airtable called because this entailed simply swapping out a BASE_ID, but with Airlock integrated, this might become more challenging.
+- have dummy data that we seed so that tests hitting that endpoint would always return that data. This would have the added benefit  of not requiring an internet  connection to run tests
+    - This is a good approach for tests at high levels of abstraction. For instance, one the `airtable.js` calls are tested and ensured to be robust, subsequent calls *using* airtable.js could just return dummy data. There  should still be a network call at the lowest level of the technical architecture though (`airtable.js`, in this case) in @dfangshuo's opinion, because otherwise a test with seeded data would not be testing anything at all, since all the tests for `airtable.js` tests for  would be the validity of the API.
+
+### Testing Pipeline
 We've had a testing pipeline for most our development in Spring 2020, but we've removed it with [#164](https://github.com/calblueprint/peoplepower-web/pull/164) because the unit tests depended on some fictitious records in Airtable.
 
 The way to set it up, however, would be to create a workflows folder in the .github folder at root. Within the workflows folder, create a file called `core.yml` that looks like:
@@ -45,3 +75,6 @@ To put all of what was said above in a more graphical form, what we had was:
               - request.spec.js
 
 ```
+
+# TODO: Testing for peoplepower-node
+@aivantg
