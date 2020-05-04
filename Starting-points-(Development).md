@@ -1,4 +1,4 @@
-## 7 points to jump in
+## 8 points to jump in
 ### 1. Finding a way to use ACH or some other fee-free payment platform in place of Paypal
 ### 2. Finding a way to store and securely communicate SSNs
 ### 3. General Bug Fix, go through tickets
@@ -74,3 +74,6 @@ Regardless, supporting this would require some significant changes, so if it tru
     - This could work well, but would require some extra work on the admin's part (especially for recalculating trickier values like Would-Be-Costs. Might not be sustainable for long term use cases
 - Maintain two separate subscriber accounts and generate bills separately, but then switch the second bill (for the unused meter) to be under the first subscriber's account manually in Airtable. Then, the subscriber would see *two* separate bills appear, though their balance would be combined and they would only have to pay off the latest one.
     - This is likely the easiest way to go about it, but it still requires extra work and it also has the issue of having weird results for the charts displayed on the subscriber dashboard since there would be two data points for each month. We would have to rectify that somehow.
+
+### 8. Divesting
+TOOD: @aivantg
