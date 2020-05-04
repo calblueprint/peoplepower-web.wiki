@@ -47,6 +47,9 @@ _These are external links to Notion pages_
 
 ## Notes
 - Project News is referred to as Community in the codebase. So the Project News screen is the `Community.js` component, the css for that is `community.css` etc.
+- The Owner table is poorly and confusingly named. See the tooltip on the Airtable base for more information.
+- The app only works on Chrome for now because of an Airlock issue
+- The CSS naming conventions is not the best right now, and there might be some intentional or unintentional style collision.
 
 
 ## Useful skills for someone to continue development
