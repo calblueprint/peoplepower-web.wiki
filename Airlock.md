@@ -16,7 +16,7 @@ Access control is used so that a user is only able to see as much data as he or 
 
 There are 2 versions of the code: 
 1. `master`, which comes with Airlock integrated, and
-2. `pp-web-base`, which is a mirror of master without Airlock. **This version has NO access control, and stores password in plaintext, so use with caution** May 03 2020 NOTE: currently not functional as is
+2. `pp-web-base`, which is a mirror of master without Airlock. **This version has NO access control, and stores password in plaintext, so use with caution. note that the same credentials (username, password) that would work for `master` would not work here, as this version of the web-app expects unhashed passwords and performs a  simple plaintext string comparison.
 
 **In peoplepower-web,** most functionality relevant to Airlock can be found in `/src/lib/airlock/airlock.js`, and here is also where the login, logout and signup functions live. 
 
