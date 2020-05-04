@@ -51,6 +51,7 @@ _These are external links to Notion pages_
 - The Owner table is poorly and confusingly named. See the tooltip on the Airtable base for more information.
 - The app only works on Chrome for now because of an Airlock issue
 - The CSS naming conventions is not the best right now, and there might be some intentional or unintentional style collision.
+- `pp-web-base` is intended to be a mirror of `master`, identical in every way (and functional) except without Airlock. This has been mostly true, but there have been a couple of missing commits here and there.
 
 
 ## Useful skills for someone to continue development
