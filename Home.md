@@ -65,3 +65,5 @@ Required:
 Bonus:
 - Familiar with Redux (not necessary, as we are using a lot of the Redux APIs)
 - Familiar with Airtable (not required, as our documentation aims to cover most of our use cases)
+
+- [Acknowledgements/Knowledge Owners](https://github.com/calblueprint/peoplepower-web/wiki/Acknowledgements)
