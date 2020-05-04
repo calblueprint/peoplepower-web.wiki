@@ -7,6 +7,7 @@
 
 ## Engineering Documentation
 - [Troubleshooting](https://github.com/calblueprint/peoplepower-web/wiki/Troubleshooting)
+- [Documentationn on Features](https://github.com/calblueprint/peoplepower-web/wiki/Features)    // Feature-specific Documentation broken down by Feature
 - [Project Structure](https://github.com/calblueprint/peoplepower-web/wiki/Project-Structure)
 - Dependencies Documentation (see 2 sections below)
 - [Bill Generation](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
