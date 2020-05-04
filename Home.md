@@ -1,6 +1,15 @@
 - For a summary of completed/incompleted features as of May 4, 2020, see [Product Roadmap (Summary)](https://github.com/calblueprint/peoplepower-web/wiki/Product-Roadmap-(Summary)).
 - For a list of great starting points for development, see [Starting Points](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(development))
 
+## Pending Documentation
+- [Charts](https://github.com/calblueprint/peoplepower-web/wiki/Charts)
+- [Technical Architecture: peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture)
+- [Schema Generator](https://github.com/calblueprint/peoplepower-web/wiki/Airtable-Schema-Generator)
+- [Airlock - Genenrating a Public/Private key pair](https://github.com/calblueprint/peoplepower-web/wiki/Airlock)
+- [Redux](https://github.com/calblueprint/peoplepower-web/wiki/Redux)
+- [Routing](https://github.com/calblueprint/peoplepower-web/wiki/Routing)
+- [Testing - peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
+
 ## Branches
 - `master`: complete version of the web-app
 - `pp-web-base`: basic version of the web-app (does not use Airlock)
