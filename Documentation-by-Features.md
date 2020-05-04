@@ -242,3 +242,19 @@ Validation for user profile happens in `onboardingUtils.js` because they have th
 In the file, there are a number of validation functions. These functions take in a value and return either an error message or an empty string (if there is no error). Some take an optional second parameter as a default error message.
 
 The variable `ValidatorData` then maps field names to the validators that they need to pass. `validateField` ensures that all the validators associated with a field pass and it returns any error messages
+
+
+## Project News
+**Overview:** 
+
+On this page, a user is able to view all project news, and make new posts (if they are admins)
+
+**Components:** 
+
+`Community.js`: This component is the main component for displaying Project News. All Project News related Components are referred to as Community... components in the codebase.
+
+The `Community.js` component displays either a `NoProjects` default component if there are no project news or a list of announcements. The component also displays an `AddAnnouncement` component if the user is an admin.
+
+**Functionality:** 
+
+The `Community.js` component is a relatively simple UI component that mostly displays the announcements passed into it as props. It is agnostic of the backend processes required to fetch such data. The `AddAnnouncement` uses utility functions to write to Airtable.
