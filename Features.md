@@ -7,9 +7,7 @@ See [Bill Generation](https://github.com/calblueprint/peoplepower-web/wiki/Bill-
 
 The first step of the onboarding process creates a user, after the first step, an owner may log out and come back to finish onboarding later at any time. When they want to come back, they simply log in with the credentials they made. 
 
-### `Onboarding.js`
-
-This is the primary component that represents all onboarding screens. It keeps track of all the onboarding user's data as they go through the process
+`Onboarding.js` This is the primary component that represents all onboarding screens. It keeps track of all the onboarding user's data as they go through the process
 
 **Functions:** 
 
@@ -219,4 +217,28 @@ Here are functionalities broken down by component/page:
     9. `triggerEmail()`: This function sends the invite email to the intended person.
 
 ## Settings
-TODO
+**Overview:** On this page, any user is able to update their contact information
+
+**Components:** 
+
+`UserProfile.js`: This component represents the entire Settings screen. It is the only component used on this page. The primary features
+
+**Functions:** 
+
+- `componentDidMount()`: On page render, this makes sure `populateOwnerInformation()` is called.
+- `componentDidUpdate()`: After an update occurs, this function checks to see if the user is different from the previous user. If the page detects a new user, it recalls `populateOwnerInformation()`
+- `handleCancel()`: This function sets the page out of edit mode and then calls `populateOwnerInformation()`
+- `handleChange()`: When in edit mode, this function is called if any of the user's information is changed.
+- `validateAndSubmitData()`: This function validates all inputs, checks if all inputs are in the correct form, and then updates the owner.
+- `onContactButtonPressed()`: This function is called whenever the contact button is pressed. Based on whether or not it is in edit mode. If is it in edit mode, it will validate, update the owner information in the database, and then refresh the page.
+- `onGeneralButtonPressed()`: This function is called whenever the general button is pressed. Based on whether or not it is in edit mode. If is it in edit mode, it will validate, update the user's information in the database, and then refresh the page.
+- `populateOwnerInformation()`: This function retrieves all of the user's information from airtable.
+- `renderInputLabel()`: This function will render the correct type of input whether it is the user's information or an input form if in edit mode.
+
+### Validation
+
+Validation for user profile happens in `onboardingUtils.js` because they have the same input types.
+
+In the file, there are a number of validation functions. These functions take in a value and return either an error message or an empty string (if there is no error). Some take an optional second parameter as a default error message.
+
+The variable `ValidatorData` then maps field names to the validators that they need to pass. `validateField` ensures that all the validators associated with a field pass and it returns any error messages
