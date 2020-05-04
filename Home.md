@@ -12,6 +12,7 @@
 - [Bill Generation](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
 - [Technical Architecture](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture) of peoplepower-web and peoplepower-node
 - [Routing](https://github.com/calblueprint/peoplepower-web/wiki/Routing)
+- [Charts](https://github.com/calblueprint/peoplepower-web/wiki/Charts)
 
 ## Design Documentation
 _These are external links to Notion pages_
