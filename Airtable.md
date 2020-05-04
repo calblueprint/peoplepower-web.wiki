@@ -5,4 +5,4 @@ TODO:
 - Running the airtable schema generator whenever the airtable schema changes
 
 ## Making Changes
-In general, **no table should be deleted**. Deleting any table will cause the app to break, as the web depends on all tables in some capacity or another.
+In general, **no table should be deleted**. Deleting any table will cause the app to break, as the table depends on all tables in some capacity or another.
