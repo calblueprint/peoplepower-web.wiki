@@ -15,7 +15,9 @@ The sections below will talk more about the technical architecture of both the w
 
 All interactions with airtable happen through function calls in the `airtable.js` file, which are airtable API function calls that make calls to Airlock under the hood (Airlock uses the same API as Airtable, and to see what  I mean, notice that the Airtable constructor is called with the string `'airlock'` as the key in `airtable.js`.
 
-A layer on top of that is the `requeset.js` function calls, which are function calls to specific tables. These can be taught of as convenience wrapper functions around the `airtable.js` functions. Lastly, we have utility functions specific to different components and use cases composed of `request.js` functions in `src/lib/utils`. 
+A layer on top of that is the `request.js` function calls, which are function calls to specific tables. These can be taught of as convenience wrapper functions around the `airtable.js` functions. Lastly, we have utility functions specific to different components and use cases composed of `request.js` functions in `src/lib/utils`. 
+
+In this way, peoplepower-web follows a 'narrow waist' architecture, where each layer  of  abstraction uses a smaller set of common functions beneath it, for code reuse and modularity.
 
 `request.js` and `airtable.js` are `generated methods` using the [airtable schema generator](https://github.com/calblueprint/peoplepower-web/wiki/Schema-Generator), which is a package written by @aivantg that generated these methods automatically based on the schema of the table. The schema generator also provides a few other files (e.g. `schema.js`) with the schema of the airtable tables.
 
