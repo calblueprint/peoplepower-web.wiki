@@ -130,3 +130,6 @@ If the admin notices a discrepancy in the data, they can manually change the val
 ## Errors
 
 Any errors on the server will prompt an email being sent to the admin. If the error is accounted for (such as an existing PG&E bill), the admin will receive an email with specific instructions on what to do (if anything) to remedy the situation. If it is an unexpected error, the email will detail the error so that a developer can look into it. 
+
+## TODO: Configuring the scheduled job
+@aivantg
