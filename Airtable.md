@@ -15,6 +15,15 @@ Breaking changes:
 - **DELETING  COLUMNS, RENAMING COLUMNS OR CHANGING COLUMN TYPES**, as all columns are used by the app at some point to access information, and changing column names, case etc. would break things.
 - **DELETING GRID VIEW**. Currently, every table has a view called 'Grid View' that the app makes requests to. Deleting that View will break the app. Deleting and/or modifying other views are fine as of May 3, 2020
 
+## `toAirtableFormat` / `fromAirtableFormat`
+The repositories uses the `toAirtableFormat` / `fromAirtableFormat` to convert between table/column names in Airtable's format and table/column names in conventional camelCase. This is done implicitly (because `airtable.js` is a generated file), but if you look into `airtable.js` you will be able to see both these functions and their invocation in the different `airtable.js` CRUD calls. 
+
+These functions also do some other conversions (like converting Announcements to announcementIds for example), with the goal of making the naming more descriptive/explicit (in the above example, for instance, Announcements actually referred to an array of announcements, which might be confusing).
+
+To see these conversions explicitly, you can see the mapping from table/column names to their camelCase counterparts in `schema.js`. This is also the file that `toAirtableFormat` and `fromAirtableFormat` perform the conversion based on.
+
+What this means in development is you must refer to table and column names in conventional javascript camelCase and in the format specified in `schema.js`. There should be plenty of examples to reference in the codebase additionally. **Referring to a table or column exactly as they are named in Airtable would not work.**
+
 ## Airtable Schema Generator
 Our project uses an Airtable Schema Generator to automatically generate:
 
