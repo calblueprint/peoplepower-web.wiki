@@ -19,6 +19,7 @@ _Last updated: May 4, 2020_
 - [Testing - peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
 - [Starting points for development - Divesting](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(Development))
 - [Bill Generation - configuring the job scheduler](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
+- [Performing Common Tasks](https://github.com/calblueprint/peoplepower-web/wiki/Performing-Common-Tasks)
 
 ## Branches
 - `master`: complete version of the web-app
