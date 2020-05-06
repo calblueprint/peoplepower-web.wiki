@@ -57,6 +57,7 @@ Schema Generator Settings:
     }
   }
 }
+```
 - `output` signifies where to output generated files
 - `mode` signifies how to get the files
 - `overwrite` signifies that we do _not_ want to overwrite airtable.js. This is set to true because on node, we need one extra line in our `airtable.js` to make it work. If the schema generator is updated, however, it's crucial to grab the latest version of `airtable.js` by setting this flag to false. 
