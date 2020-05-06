@@ -35,6 +35,7 @@ The current approach of testing relies on specific dummy data being in Airtalbe,
     - The cons of such an approach would be the need to have an entire base supported just for testing. This was initially simple with naked Airtable called because this entailed simply swapping out a BASE_ID, but with Airlock integrated, this might become more challenging.
 - have dummy data that we seed so that tests hitting that endpoint would always return that data. This would have the added benefit  of not requiring an internet  connection to run tests
     - This is a good approach for tests at high levels of abstraction. For instance, one the `airtable.js` calls are tested and ensured to be robust, subsequent calls *using* airtable.js could just return dummy data. There  should still be a network call at the lowest level of the technical architecture though (`airtable.js`, in this case) in @dfangshuo's opinion, because otherwise a test with seeded data would not be testing anything at all, since all the tests for `airtable.js` tests for  would be the validity of the API.
+- @aivantg thoughts: I think the most important candidates for testing are the utility functions that build on top of `airtable.js` and `request.js`. `airtable.js` and `request.js` are _effectively_ part of a separate package all together, so testing them does not really represent our app functioning. I think testing utility functions would be essential, since they are the ones that handle the business logic of our app and the ones that are likely the most fragile. If there is a problem lower down in the hierarchy, it will be surfaced by these higher level tests. 
 
 ### Testing Pipeline
 We've had a testing pipeline for most our development in Spring 2020, but we've removed it with [#164](https://github.com/calblueprint/peoplepower-web/pull/164) because the unit tests depended on some fictitious records in Airtable.
@@ -76,5 +77,8 @@ To put all of what was said above in a more graphical form, what we had was:
 
 ```
 
-# TODO: Testing for peoplepower-node
-@aivantg
+## `peoplepower-node`
+
+We have never attempted a testing pipeline on peoplepower-node, but it is a great candidate for one. The backend is made up of a number of different endpoints that all have defined tasks. Some are simple and testing involves just making sure that a properly formatted requests triggers an expected action. 
+
+If we were able to simulate the data the endpoints received from external APIs (like Enphase or UtilityAPI) we could set up expectations for them and test bill generation as well. This is aided by the fact that bill generation is broken up into multiple helper functions. Though it is difficult to test for valid content since the output is a PDF, which can only be assessed visually. Instead, we could make tests to inspect the data on airtable. 
