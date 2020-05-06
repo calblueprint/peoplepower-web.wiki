@@ -1,6 +1,4 @@
-Bill generation is a process that lives in the backend of our web app that generates bills for subscribers. It runs on a node server hosted on Heroku. It is made up of three main steps: Bill Creation, PDF Generation, and Approval. The diagram below captures the basic flow **_except_** that at the end, the bill is not sent to the owner but rather the admin.
-
-![Diagram](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/120fe36d-a0ac-4941-be2e-f66fc5457fa3/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200503%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200503T003605Z&X-Amz-Expires=86400&X-Amz-Signature=e10101d8b598704c81cb27901fafc77b728207374a122087b1061d794908f0d7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+Bill generation is a process that lives in the backend of our web app that generates bills for subscribers. It runs on a node server hosted on Heroku. It is made up of three main steps: Bill Creation, PDF Generation, and Approval. 
 
 ## Bill Creation
 
@@ -130,6 +128,3 @@ If the admin notices a discrepancy in the data, they can manually change the val
 ## Errors
 
 Any errors on the server will prompt an email being sent to the admin. If the error is accounted for (such as an existing PG&E bill), the admin will receive an email with specific instructions on what to do (if anything) to remedy the situation. If it is an unexpected error, the email will detail the error so that a developer can look into it. 
-
-## TODO: Configuring the scheduled job
-@aivantg
