@@ -76,7 +76,9 @@ Regardless, supporting this would require some significant changes, so if it tru
     - This is likely the easiest way to go about it, but it still requires extra work and it also has the issue of having weird results for the charts displayed on the subscriber dashboard since there would be two data points for each month. We would have to rectify that somehow.
 
 ### 8. Divesting
-TOOD: @aivantg
+Currently, trying to divest simply pops up a modal to contact an admin. If we wanted, we could set up a flow where clicking the divest button will send an email to an admin. To do this, we'd have to set up a new endpoint on `peoplepower-node` that could receive a divest request and trigger an email. The frontend would then send a request to this endpoint along with notifying the user. We could also consider having a flag in airtable so they can't send a request multiple times. 
+
+This would be very similar to the invite endpoint, except the recipient would be an admin. 
 
 ### 9. Logging
 No logging is currently used. Solutions like Sentry or Fullstory can be considered to log errors
