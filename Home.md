@@ -10,12 +10,10 @@ _Last updated: May 4, 2020_
 - For peoplepower-node, see the README [here](https://github.com/calblueprint/peoplepower-node)
 
 ## Pending Documentation
-- [Charts](https://github.com/calblueprint/peoplepower-web/wiki/Charts)
 - [Technical Architecture: peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture)
 - [Schema Generator](https://github.com/calblueprint/peoplepower-web/wiki/Airtable-Schema-Generator)
 - [Airlock - Genenrating a Public/Private key pair](https://github.com/calblueprint/peoplepower-web/wiki/Airlock)
 - [Redux](https://github.com/calblueprint/peoplepower-web/wiki/Redux)
-- [Routing](https://github.com/calblueprint/peoplepower-web/wiki/Routing)
 - [Testing - peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
 - [Starting points for development - Divesting](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(Development))
 - [Bill Generation - configuring the job scheduler](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
