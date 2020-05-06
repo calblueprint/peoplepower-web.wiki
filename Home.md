@@ -11,8 +11,6 @@ _Last updated: May 4, 2020_
 
 ## Pending Documentation
 - [Technical Architecture: peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture)
-- [Schema Generator](https://github.com/calblueprint/peoplepower-web/wiki/Airtable-Schema-Generator)
-- [Airlock - Genenrating a Public/Private key pair](https://github.com/calblueprint/peoplepower-web/wiki/Airlock)
 - [Redux](https://github.com/calblueprint/peoplepower-web/wiki/Redux)
 - [Testing - peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
 - [Starting points for development - Divesting](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(Development))
