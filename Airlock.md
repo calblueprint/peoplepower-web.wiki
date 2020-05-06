@@ -39,7 +39,19 @@ new Airlock({
   airtablePasswordColumn: 'Password'    /* The column name containing the password of the app */ 
 });
 ```
-# TODO @aivantg: generating a public/private key pair on the server 
+
+## Public/Private Key Pair
+
+In order to run Airlock, we need a public/private key pair for the server. These should only be generated once and should **_never_** be committed to git. If they are ever regenerated, all existing sessions for a user will be invalidated and all users will need to log in again. You will also need these keys locally in order to test airlock, these should be shared with developers through secure means. 
+
+### Generating Keys
+
+The commands below will generate a private key and a public key respectively. The contents of `jwt.key` should entirely be pasted into a `PRIVATE_KEY` env variable on the server. Similarly, `jwt.key.pub` should be pasted into the `PUBLIC_KEY` env variable. Locally, these files should be kept in the otherwise empty `config` folder. Even if this folder is empty, it must exist for Airlock to function. 
+
+```
+ssh-keygen -t rsa -b 4096 -m PEM -f jwt.key
+openssl rsa -in jwt.key -pubout -outform PEM -out jwt.key.pub
+```
 
 And that's it! On the client app, the URL of the node server needs to be specified, but otherwise, this is all it takes to get Airlock up and running. We also need to write access control rules because that is not provided by default. This is the subject of the next section:
 
