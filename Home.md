@@ -12,8 +12,6 @@ _Last updated: May 4, 2020_
 ## Pending Documentation
 - [Technical Architecture: peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture)
 - [Redux](https://github.com/calblueprint/peoplepower-web/wiki/Redux)
-- [Testing - peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Testing)
-- [Starting points for development - Divesting](https://github.com/calblueprint/peoplepower-web/wiki/Starting-points-(Development))
 - [Bill Generation - configuring the job scheduler](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
 - [Performing Common Tasks](https://github.com/calblueprint/peoplepower-web/wiki/Performing-Common-Tasks)
 
