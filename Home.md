@@ -9,9 +9,6 @@ _Last updated: May 4, 2020_
 - For peoplepower-web, see the README [here](https://github.com/calblueprint/peoplepower-web)
 - For peoplepower-node, see the README [here](https://github.com/calblueprint/peoplepower-node)
 
-## Pending Documentation
-- [Performing Common Tasks](https://github.com/calblueprint/peoplepower-web/wiki/Performing-Common-Tasks)
-
 ## Branches
 - `master`: complete version of the web-app
 - `pp-web-base`: basic version of the web-app (does not use Airlock) - note that the same credentials (username, password) that would work for `master` would not work here, as this version of the web-app expects unhashed passwords
