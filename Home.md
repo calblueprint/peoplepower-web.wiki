@@ -10,9 +10,6 @@ _Last updated: May 4, 2020_
 - For peoplepower-node, see the README [here](https://github.com/calblueprint/peoplepower-node)
 
 ## Pending Documentation
-- [Technical Architecture: peoplepower-node](https://github.com/calblueprint/peoplepower-web/wiki/Technical-Architecture)
-- [Redux](https://github.com/calblueprint/peoplepower-web/wiki/Redux)
-- [Bill Generation - configuring the job scheduler](https://github.com/calblueprint/peoplepower-web/wiki/Bill-Generation)
 - [Performing Common Tasks](https://github.com/calblueprint/peoplepower-web/wiki/Performing-Common-Tasks)
 
 ## Branches
