@@ -12,6 +12,9 @@ The web client (peoplepower-web) interacts with Airlock for all interactions wit
 The sections below will talk more about the technical architecture of both the web client and server.
 
 ## peoplepower-web
+
+This web app was bootstrapped using `create-react-app` and a lot of the start, build, and test scripts are taken from the provided libraries. 
+
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1a07742b-6596-46af-a9dc-3bd6064122b4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200503%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200503T233440Z&X-Amz-Expires=86400&X-Amz-Signature=a5ab3f3321894a51558e46e61cd144d1e0e264d635dea18fd6d47ac8ab418eaa&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
 All interactions with airtable happen through function calls in the `airtable.js` file, which are airtable API function calls that make calls to Airlock under the hood (Airlock uses the same API as Airtable, and to see what  I mean, notice that the Airtable constructor is called with the string `'airlock'` as the key in `airtable.js`.
@@ -40,6 +43,10 @@ Again, in an ideal world, this abstraction barrier would be 100% adhered to, but
 ## peoplepower-node
 
 The backend server, as described above, is split into two parts. Airlock, which serves as the middleman for all requests between the frontend and Airtable, and the API Endpoints, which run one-off tasks directly interfacing with Airtable. 
+
+The backend server needs to be run using `babel-node` as it uses language features that are currently not in Node (such as the `import` syntax). Babel is a transpiler that converts the latest javascript syntax to a compatible version. 
+
+You can run the server using `yarn start` but if you want to run an individual file, you will need to use `babel-node` instead of `node`
 
 ### API Endpoints
 
